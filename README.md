@@ -15,6 +15,7 @@ A structured, Git-tracked revision repository for **GATE 2027 Data Science & Art
 - **[Flashcards/README.md](./Flashcards/README.md)** — All 6 active-recall flashcard decks (130 cards + 94 checkpoints).
 - **[Pyqs/README.md](./Pyqs/README.md)** — All 6 worked Q&A revision banks (390 questions + Maths cheatsheet).
 - **[Pyqs/maths/cheatsheet.md](./Pyqs/maths/cheatsheet.md)** — 1-page Engineering Mathematics Master Formula Cheatsheet.
+- **Companion MCP Server:** [@shrey160/Gate-DA-rev-MCP](https://github.com/shrey160/Gate-DA-rev-MCP) — Remote Supabase Edge Functions MCP server with Postgres full-text search and multi-agent session state.
 
 ---
 
