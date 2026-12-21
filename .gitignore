@@ -15,3 +15,7 @@ desktop.ini
 __pycache__/
 *.pyc
 *.pyo
+
+# Local session context & MCP state (private, not committed)
+context/
+context.md

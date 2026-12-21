@@ -87,3 +87,15 @@ When answering a learner's question about a card or PYQ:
 - **Do NOT parse `Gate_DA_2027_Ultima.pdf`** during normal queries—it is a combined duplicate of the 12 individual PDFs plus the roadmap.
 - When adding new notes, examples, or corrections, keep the folder-README convention and update the parent `README.md` and `INDEX.md` if IDs or counts change.
 - Keep all cross-links **relative** (e.g., `../../../Pyqs/ml/q34/README.md`) so the repository stays portable on GitHub and locally.
+
+---
+
+## 6. Session Context & Future External MCP Server
+
+When the local (gitignored) session context files are present in this workspace:
+
+- **Files:** `context.md` (learner preferences & MCP reference), `context/state.md` (live session snapshot), and `context/logs.md` (history).
+- **Session Start:** Read `context.md` and `context/state.md`, then update `context/state.md` to reflect the active focus and timestamp.
+- **Session End:** Update `context/state.md` with new progress, weak areas, and next steps (**hard limit: 100 lines** — compress or prune mastered items instead of exceeding 100 lines), and **append** a dated summary entry to `context/logs.md` (**strictly append-only** — never edit or delete prior entries).
+- **Privacy:** `context/` and `context.md` are listed in `.gitignore` so personal progress and private MCP deployment config stay out of the public repository. If those files do not exist in a fresh clone, skip them cleanly without creating errors.
+- **External MCP Server Integration:** A separate, externally hosted MCP server repo can consume this repository's deterministic read-only paths (`INDEX.md`, `Flashcards/<subject>/card-NN/README.md`, `Flashcards/<subject>/checkpoints/README.md`, `Pyqs/<subject>/<id>/README.md`, and `Pyqs/maths/cheatsheet.md`) and pair them with its own backed `state.md` (≤ 100 lines) and `logs.md` (append-only) contract.
